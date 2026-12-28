@@ -1,0 +1,48 @@
+.time-line-container>div:last-child .education__time>.education__line {
+    display: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0b0d12;
+    background-image: radial-gradient(ellipse at 80% 0%, rgba(145, 167, 255, 0.08), transparent 34rem);
+}
+
+.drawer-content {
+    background-color: transparent;
+}
+
+.hero-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 85% 20%, rgba(215, 255, 114, 0.11), transparent 22rem),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.035), transparent 65%);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.2);
+}
+
+.hero-panel::after {
+    position: absolute;
+    z-index: -1;
+    top: -8rem;
+    right: -5rem;
+    width: 24rem;
+    height: 24rem;
+    border: 1px solid rgba(215, 255, 114, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 2.5rem rgba(215, 255, 114, 0.025),
+        0 0 0 5rem rgba(215, 255, 114, 0.02);
+    content: "";
+    pointer-events: none;
+}
+
+.hero-title {
+    letter-spacing: -0.065em;
+    line-height: 0.98;
+}

@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout sideBarActiveItemID="home">
+  <div class="space-y-16">
+    <section class="hero-panel rounded-3xl border border-base-300 px-7 py-12 sm:px-10 sm:py-16">
+      <p class="mb-5 text-sm font-bold uppercase tracking-[0.24em] text-primary">Astrophysics <span class="text-base-content/50">·</span> NJIT</p>
+      <h1 class="hero-title max-w-3xl text-5xl font-black sm:text-7xl lg:text-8xl">
+        Elijah <span class="text-primary">“Elig”</span><br />Griggs
+      </h1>
+      <p class="mt-7 max-w-xl text-lg leading-relaxed text-base-content/75 sm:text-xl">
+        Astrophysics student at NJIT. This is where I’ll share my work, interests, and projects as they take shape.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a class="btn btn-primary" href="/projects">
+          Explore projects
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17 17 7M8 7h9v9" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a class="btn btn-ghost border border-base-300" href="#about">A little about me</a>
+      </div>
+      <div class="mt-12 border-t border-base-content/10 pt-4 text-xs font-semibold uppercase tracking-[0.2em] text-base-content/40">
+        Personal portfolio <span class="mx-2 text-primary">/</span> New Jersey
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-8">
+      <p class="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-primary">About</p>
+      <h2 class="text-3xl font-bold sm:text-4xl">Looking up, asking questions.</h2>
+      <p class="mt-5 max-w-2xl text-lg leading-relaxed text-base-content/70">
+        I’m Elijah “Elig” Griggs, studying astrophysics at NJIT. I’m building this space to share what I work on and learn along the way.
+      </p>
+    </section>
+
+    <section class="border-t border-base-300 pt-9">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-primary">Selected work</p>
+          <h2 class="text-3xl font-bold sm:text-4xl">Projects</h2>
+        </div>
+        <a class="link link-primary inline-flex items-center gap-1 font-semibold" href="/projects">
+          View projects
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17 17 7M8 7h9v9" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+      <p class="mt-5 max-w-xl leading-relaxed text-base-content/65">
+        I’m putting this collection together. Check back soon to see the projects I add.
+      </p>
+    </section>
+  </div>
+</BaseLayout>

@@ -1,0 +1,24 @@
+---
+import SideBarFooter from "./SideBarFooter.astro";
+import SideBarMenu from "./SideBarMenu.astro";
+const { sideBarActiveItemID } = Astro.props;
+---
+
+<div class="drawer-side z-40">
+  <label for="my-drawer" class="drawer-overlay"></label>
+  <aside class="px-2 pt-2 h-auto min-h-full w-[19rem] bg-base-200 text-base-content flex flex-col">
+    <div class="w-fit mx-auto mt-5 mb-6">
+      <a href="/">
+        <div class="flex h-28 w-28 items-center justify-center rounded-full border border-primary/40 bg-base-300 text-3xl font-black tracking-tight text-primary transition hover:scale-105" aria-label="Elijah Griggs monogram">
+          EG
+        </div>
+        <div class="mt-4 text-center">
+          <div class="font-bold">Elijah “Elig” Griggs</div>
+          <div class="mt-1 text-sm opacity-65">Astrophysics · NJIT</div>
+        </div>
+      </a>
+    </div>
+    <SideBarMenu sideBarActiveItemID={sideBarActiveItemID} />
+    <SideBarFooter />
+  </aside>
+</div>
